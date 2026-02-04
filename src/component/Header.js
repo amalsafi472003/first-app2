@@ -38,6 +38,18 @@ export default function Header() {
               Tips
             </NavLink>
           </li>
+
+                    <li className="main-list">
+            <NavLink className="main-link" to="/SignIn">
+              Signin
+            </NavLink>
+          </li>
+
+                    <li className="main-list">
+            <NavLink className="main-link" to="/SignUp">
+              Signup
+            </NavLink>
+          </li>
         </ul>
       </header>
     </div>
